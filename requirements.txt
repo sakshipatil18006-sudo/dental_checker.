@@ -1,0 +1,10 @@
+opencv-python
+numpy
+matplotlib
+scikit-learn
+pillow
+streamlit
+
+# Optional: install for local model training and AI segmentation
+# torch
+# torchvision
